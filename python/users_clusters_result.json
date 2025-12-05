@@ -1,0 +1,802 @@
+[
+    {
+        "user_id": 1,
+        "cluster": 0
+    },
+    {
+        "user_id": 2,
+        "cluster": 0
+    },
+    {
+        "user_id": 3,
+        "cluster": 5
+    },
+    {
+        "user_id": 4,
+        "cluster": 0
+    },
+    {
+        "user_id": 6,
+        "cluster": 0
+    },
+    {
+        "user_id": 7,
+        "cluster": 2
+    },
+    {
+        "user_id": 8,
+        "cluster": 8
+    },
+    {
+        "user_id": 9,
+        "cluster": 8
+    },
+    {
+        "user_id": 10,
+        "cluster": 0
+    },
+    {
+        "user_id": 11,
+        "cluster": 0
+    },
+    {
+        "user_id": 12,
+        "cluster": 0
+    },
+    {
+        "user_id": 13,
+        "cluster": 8
+    },
+    {
+        "user_id": 14,
+        "cluster": 6
+    },
+    {
+        "user_id": 15,
+        "cluster": 0
+    },
+    {
+        "user_id": 16,
+        "cluster": 0
+    },
+    {
+        "user_id": 17,
+        "cluster": 0
+    },
+    {
+        "user_id": 18,
+        "cluster": 0
+    },
+    {
+        "user_id": 19,
+        "cluster": 3
+    },
+    {
+        "user_id": 20,
+        "cluster": 6
+    },
+    {
+        "user_id": 21,
+        "cluster": 6
+    },
+    {
+        "user_id": 22,
+        "cluster": 6
+    },
+    {
+        "user_id": 23,
+        "cluster": 6
+    },
+    {
+        "user_id": 24,
+        "cluster": 8
+    },
+    {
+        "user_id": 25,
+        "cluster": 0
+    },
+    {
+        "user_id": 26,
+        "cluster": 0
+    },
+    {
+        "user_id": 27,
+        "cluster": 0
+    },
+    {
+        "user_id": 28,
+        "cluster": 0
+    },
+    {
+        "user_id": 29,
+        "cluster": 0
+    },
+    {
+        "user_id": 30,
+        "cluster": 0
+    },
+    {
+        "user_id": 31,
+        "cluster": 0
+    },
+    {
+        "user_id": 32,
+        "cluster": 0
+    },
+    {
+        "user_id": 33,
+        "cluster": 0
+    },
+    {
+        "user_id": 34,
+        "cluster": 0
+    },
+    {
+        "user_id": 35,
+        "cluster": 0
+    },
+    {
+        "user_id": 36,
+        "cluster": 0
+    },
+    {
+        "user_id": 37,
+        "cluster": 0
+    },
+    {
+        "user_id": 38,
+        "cluster": 0
+    },
+    {
+        "user_id": 39,
+        "cluster": 0
+    },
+    {
+        "user_id": 40,
+        "cluster": 0
+    },
+    {
+        "user_id": 41,
+        "cluster": 7
+    },
+    {
+        "user_id": 42,
+        "cluster": 2
+    },
+    {
+        "user_id": 43,
+        "cluster": 9
+    },
+    {
+        "user_id": 44,
+        "cluster": 0
+    },
+    {
+        "user_id": 45,
+        "cluster": 0
+    },
+    {
+        "user_id": 46,
+        "cluster": 0
+    },
+    {
+        "user_id": 47,
+        "cluster": 0
+    },
+    {
+        "user_id": 48,
+        "cluster": 0
+    },
+    {
+        "user_id": 49,
+        "cluster": 5
+    },
+    {
+        "user_id": 50,
+        "cluster": 0
+    },
+    {
+        "user_id": 51,
+        "cluster": 6
+    },
+    {
+        "user_id": 52,
+        "cluster": 0
+    },
+    {
+        "user_id": 53,
+        "cluster": 6
+    },
+    {
+        "user_id": 54,
+        "cluster": 0
+    },
+    {
+        "user_id": 55,
+        "cluster": 0
+    },
+    {
+        "user_id": 56,
+        "cluster": 0
+    },
+    {
+        "user_id": 57,
+        "cluster": 0
+    },
+    {
+        "user_id": 58,
+        "cluster": 0
+    },
+    {
+        "user_id": 59,
+        "cluster": 0
+    },
+    {
+        "user_id": 60,
+        "cluster": 5
+    },
+    {
+        "user_id": 61,
+        "cluster": 7
+    },
+    {
+        "user_id": 62,
+        "cluster": 1
+    },
+    {
+        "user_id": 63,
+        "cluster": 0
+    },
+    {
+        "user_id": 64,
+        "cluster": 0
+    },
+    {
+        "user_id": 65,
+        "cluster": 0
+    },
+    {
+        "user_id": 66,
+        "cluster": 1
+    },
+    {
+        "user_id": 67,
+        "cluster": 5
+    },
+    {
+        "user_id": 68,
+        "cluster": 0
+    },
+    {
+        "user_id": 69,
+        "cluster": 0
+    },
+    {
+        "user_id": 70,
+        "cluster": 0
+    },
+    {
+        "user_id": 71,
+        "cluster": 0
+    },
+    {
+        "user_id": 72,
+        "cluster": 0
+    },
+    {
+        "user_id": 73,
+        "cluster": 0
+    },
+    {
+        "user_id": 74,
+        "cluster": 0
+    },
+    {
+        "user_id": 75,
+        "cluster": 0
+    },
+    {
+        "user_id": 76,
+        "cluster": 0
+    },
+    {
+        "user_id": 77,
+        "cluster": 0
+    },
+    {
+        "user_id": 78,
+        "cluster": 0
+    },
+    {
+        "user_id": 79,
+        "cluster": 0
+    },
+    {
+        "user_id": 80,
+        "cluster": 0
+    },
+    {
+        "user_id": 81,
+        "cluster": 0
+    },
+    {
+        "user_id": 82,
+        "cluster": 0
+    },
+    {
+        "user_id": 83,
+        "cluster": 0
+    },
+    {
+        "user_id": 84,
+        "cluster": 0
+    },
+    {
+        "user_id": 85,
+        "cluster": 0
+    },
+    {
+        "user_id": 86,
+        "cluster": 0
+    },
+    {
+        "user_id": 87,
+        "cluster": 0
+    },
+    {
+        "user_id": 88,
+        "cluster": 0
+    },
+    {
+        "user_id": 89,
+        "cluster": 0
+    },
+    {
+        "user_id": 90,
+        "cluster": 0
+    },
+    {
+        "user_id": 91,
+        "cluster": 0
+    },
+    {
+        "user_id": 92,
+        "cluster": 0
+    },
+    {
+        "user_id": 93,
+        "cluster": 0
+    },
+    {
+        "user_id": 94,
+        "cluster": 0
+    },
+    {
+        "user_id": 95,
+        "cluster": 5
+    },
+    {
+        "user_id": 96,
+        "cluster": 0
+    },
+    {
+        "user_id": 97,
+        "cluster": 1
+    },
+    {
+        "user_id": 98,
+        "cluster": 0
+    },
+    {
+        "user_id": 99,
+        "cluster": 0
+    },
+    {
+        "user_id": 100,
+        "cluster": 3
+    },
+    {
+        "user_id": 101,
+        "cluster": 0
+    },
+    {
+        "user_id": 102,
+        "cluster": 0
+    },
+    {
+        "user_id": 103,
+        "cluster": 1
+    },
+    {
+        "user_id": 104,
+        "cluster": 0
+    },
+    {
+        "user_id": 105,
+        "cluster": 0
+    },
+    {
+        "user_id": 106,
+        "cluster": 0
+    },
+    {
+        "user_id": 107,
+        "cluster": 0
+    },
+    {
+        "user_id": 108,
+        "cluster": 0
+    },
+    {
+        "user_id": 109,
+        "cluster": 9
+    },
+    {
+        "user_id": 110,
+        "cluster": 0
+    },
+    {
+        "user_id": 111,
+        "cluster": 0
+    },
+    {
+        "user_id": 112,
+        "cluster": 0
+    },
+    {
+        "user_id": 113,
+        "cluster": 0
+    },
+    {
+        "user_id": 114,
+        "cluster": 0
+    },
+    {
+        "user_id": 115,
+        "cluster": 0
+    },
+    {
+        "user_id": 116,
+        "cluster": 0
+    },
+    {
+        "user_id": 117,
+        "cluster": 0
+    },
+    {
+        "user_id": 118,
+        "cluster": 0
+    },
+    {
+        "user_id": 119,
+        "cluster": 0
+    },
+    {
+        "user_id": 120,
+        "cluster": 0
+    },
+    {
+        "user_id": 121,
+        "cluster": 0
+    },
+    {
+        "user_id": 122,
+        "cluster": 0
+    },
+    {
+        "user_id": 123,
+        "cluster": 0
+    },
+    {
+        "user_id": 124,
+        "cluster": 7
+    },
+    {
+        "user_id": 125,
+        "cluster": 0
+    },
+    {
+        "user_id": 126,
+        "cluster": 1
+    },
+    {
+        "user_id": 127,
+        "cluster": 0
+    },
+    {
+        "user_id": 128,
+        "cluster": 0
+    },
+    {
+        "user_id": 129,
+        "cluster": 0
+    },
+    {
+        "user_id": 130,
+        "cluster": 0
+    },
+    {
+        "user_id": 131,
+        "cluster": 0
+    },
+    {
+        "user_id": 132,
+        "cluster": 0
+    },
+    {
+        "user_id": 133,
+        "cluster": 0
+    },
+    {
+        "user_id": 134,
+        "cluster": 0
+    },
+    {
+        "user_id": 135,
+        "cluster": 0
+    },
+    {
+        "user_id": 136,
+        "cluster": 0
+    },
+    {
+        "user_id": 137,
+        "cluster": 0
+    },
+    {
+        "user_id": 138,
+        "cluster": 0
+    },
+    {
+        "user_id": 139,
+        "cluster": 0
+    },
+    {
+        "user_id": 140,
+        "cluster": 0
+    },
+    {
+        "user_id": 141,
+        "cluster": 0
+    },
+    {
+        "user_id": 142,
+        "cluster": 0
+    },
+    {
+        "user_id": 143,
+        "cluster": 0
+    },
+    {
+        "user_id": 144,
+        "cluster": 0
+    },
+    {
+        "user_id": 145,
+        "cluster": 0
+    },
+    {
+        "user_id": 146,
+        "cluster": 0
+    },
+    {
+        "user_id": 147,
+        "cluster": 0
+    },
+    {
+        "user_id": 148,
+        "cluster": 0
+    },
+    {
+        "user_id": 149,
+        "cluster": 0
+    },
+    {
+        "user_id": 150,
+        "cluster": 0
+    },
+    {
+        "user_id": 151,
+        "cluster": 0
+    },
+    {
+        "user_id": 152,
+        "cluster": 0
+    },
+    {
+        "user_id": 153,
+        "cluster": 0
+    },
+    {
+        "user_id": 154,
+        "cluster": 0
+    },
+    {
+        "user_id": 155,
+        "cluster": 0
+    },
+    {
+        "user_id": 156,
+        "cluster": 0
+    },
+    {
+        "user_id": 157,
+        "cluster": 0
+    },
+    {
+        "user_id": 158,
+        "cluster": 0
+    },
+    {
+        "user_id": 159,
+        "cluster": 0
+    },
+    {
+        "user_id": 160,
+        "cluster": 0
+    },
+    {
+        "user_id": 161,
+        "cluster": 0
+    },
+    {
+        "user_id": 162,
+        "cluster": 0
+    },
+    {
+        "user_id": 163,
+        "cluster": 0
+    },
+    {
+        "user_id": 164,
+        "cluster": 0
+    },
+    {
+        "user_id": 165,
+        "cluster": 0
+    },
+    {
+        "user_id": 166,
+        "cluster": 0
+    },
+    {
+        "user_id": 167,
+        "cluster": 2
+    },
+    {
+        "user_id": 168,
+        "cluster": 6
+    },
+    {
+        "user_id": 169,
+        "cluster": 0
+    },
+    {
+        "user_id": 170,
+        "cluster": 0
+    },
+    {
+        "user_id": 171,
+        "cluster": 1
+    },
+    {
+        "user_id": 172,
+        "cluster": 5
+    },
+    {
+        "user_id": 173,
+        "cluster": 0
+    },
+    {
+        "user_id": 174,
+        "cluster": 8
+    },
+    {
+        "user_id": 175,
+        "cluster": 0
+    },
+    {
+        "user_id": 176,
+        "cluster": 0
+    },
+    {
+        "user_id": 177,
+        "cluster": 7
+    },
+    {
+        "user_id": 178,
+        "cluster": 0
+    },
+    {
+        "user_id": 179,
+        "cluster": 5
+    },
+    {
+        "user_id": 180,
+        "cluster": 0
+    },
+    {
+        "user_id": 181,
+        "cluster": 0
+    },
+    {
+        "user_id": 182,
+        "cluster": 0
+    },
+    {
+        "user_id": 183,
+        "cluster": 0
+    },
+    {
+        "user_id": 184,
+        "cluster": 0
+    },
+    {
+        "user_id": 185,
+        "cluster": 0
+    },
+    {
+        "user_id": 186,
+        "cluster": 1
+    },
+    {
+        "user_id": 187,
+        "cluster": 2
+    },
+    {
+        "user_id": 188,
+        "cluster": 4
+    },
+    {
+        "user_id": 189,
+        "cluster": 0
+    },
+    {
+        "user_id": 190,
+        "cluster": 0
+    },
+    {
+        "user_id": 191,
+        "cluster": 0
+    },
+    {
+        "user_id": 192,
+        "cluster": 0
+    },
+    {
+        "user_id": 193,
+        "cluster": 0
+    },
+    {
+        "user_id": 194,
+        "cluster": 0
+    },
+    {
+        "user_id": 195,
+        "cluster": 0
+    },
+    {
+        "user_id": 196,
+        "cluster": 0
+    },
+    {
+        "user_id": 197,
+        "cluster": 5
+    },
+    {
+        "user_id": 198,
+        "cluster": 7
+    },
+    {
+        "user_id": 199,
+        "cluster": 0
+    },
+    {
+        "user_id": 200,
+        "cluster": 0
+    },
+    {
+        "user_id": 201,
+        "cluster": 0
+    }
+]

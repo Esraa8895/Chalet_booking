@@ -1,0 +1,6002 @@
+[
+    {
+        "id": 1,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 2,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 3,
+        "latitude": 34.66889433333333,
+        "longitude": 36.31142283333333,
+        "average_price": 131666.66666666666,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "trips": [
+            0,
+            1,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 4,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 6,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 7,
+        "latitude": 34.3072995,
+        "longitude": 36.5611785,
+        "average_price": 125000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            1,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 8,
+        "latitude": 34.461428999999995,
+        "longitude": 36.2733635,
+        "average_price": 120000,
+        "chalet_features": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            1,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 9,
+        "latitude": 35.185136,
+        "longitude": 35.947782,
+        "average_price": 120000,
+        "chalet_features": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 10,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            1
+        ],
+        "trips": [
+            0,
+            1,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 11,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 12,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 13,
+        "latitude": 33.737722,
+        "longitude": 36.598945,
+        "average_price": 120000,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 14,
+        "latitude": 35.679764666666664,
+        "longitude": 35.975227333333336,
+        "average_price": 153333.33333333334,
+        "chalet_features": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 15,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 16,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 17,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 18,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 19,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 170000,
+        "chalet_features": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 20,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 150000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 21,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 150000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 22,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 150000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 23,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 150000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 24,
+        "latitude": 35.185136,
+        "longitude": 35.947782,
+        "average_price": 120000,
+        "chalet_features": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 25,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 26,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 27,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 28,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 29,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 30,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 31,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 32,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 33,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 34,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 35,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 36,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 37,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 38,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 39,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 40,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 41,
+        "latitude": 34.732746199999994,
+        "longitude": 36.066945399999994,
+        "average_price": 162000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            1,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 42,
+        "latitude": 34.875643,
+        "longitude": 36.256989,
+        "average_price": 125000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 43,
+        "latitude": 33.725393,
+        "longitude": 36.127446,
+        "average_price": 180000,
+        "chalet_features": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 44,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 45,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 46,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 47,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 48,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 49,
+        "latitude": 35.2792385,
+        "longitude": 36.19067,
+        "average_price": 135000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 50,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 51,
+        "latitude": 34.8878886,
+        "longitude": 36.1021909,
+        "average_price": 148000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            1,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 52,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 53,
+        "latitude": 34.780892,
+        "longitude": 36.02406266666667,
+        "average_price": 151666.66666666666,
+        "chalet_features": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 54,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 55,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 56,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 57,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 58,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 59,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 60,
+        "latitude": 34.35020575,
+        "longitude": 36.12205075,
+        "average_price": 130000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 61,
+        "latitude": 35.47765275,
+        "longitude": 35.939113,
+        "average_price": 158750,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 62,
+        "latitude": 35.281814,
+        "longitude": 36.1959795,
+        "average_price": 142500,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    {
+        "id": 63,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 64,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 65,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 66,
+        "latitude": 33.156767,
+        "longitude": 36.427745,
+        "average_price": 140000,
+        "chalet_features": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 67,
+        "latitude": 34.24562,
+        "longitude": 36.2201135,
+        "average_price": 130000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 68,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 69,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 70,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 71,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 72,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 73,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 74,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 75,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 76,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 77,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 78,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 79,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 80,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 81,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 82,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 83,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 84,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            1,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 85,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 86,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 87,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 88,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 89,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 90,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 91,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 92,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 93,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 94,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 95,
+        "latitude": 34.607164166666664,
+        "longitude": 36.32398466666667,
+        "average_price": 136666.66666666666,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 96,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 97,
+        "latitude": 34.8305045,
+        "longitude": 36.0588785,
+        "average_price": 142500,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 98,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 99,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 100,
+        "latitude": 34.977483666666664,
+        "longitude": 36.00442266666666,
+        "average_price": 166666.66666666666,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 101,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 102,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 103,
+        "latitude": 32.697937,
+        "longitude": 36.672252,
+        "average_price": 145000,
+        "chalet_features": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 104,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 105,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 106,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 107,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 108,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 109,
+        "latitude": 33.725393,
+        "longitude": 36.127446,
+        "average_price": 180000,
+        "chalet_features": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 110,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 111,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 112,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 113,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 114,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 115,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 116,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 117,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 118,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 119,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 120,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 121,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 122,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 123,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 124,
+        "latitude": 33.94451766666666,
+        "longitude": 36.211198,
+        "average_price": 160000,
+        "chalet_features": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    {
+        "id": 125,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 126,
+        "latitude": 34.213851,
+        "longitude": 36.30186033333333,
+        "average_price": 138333.33333333334,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    {
+        "id": 127,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 128,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 129,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 130,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 131,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 132,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 133,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 134,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 135,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 136,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 137,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 138,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 139,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 140,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 141,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 142,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 143,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 144,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    {
+        "id": 145,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 146,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 147,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 148,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 149,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 150,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 151,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 152,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 153,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 154,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 155,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            1
+        ]
+    },
+    {
+        "id": 156,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 157,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 158,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 159,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 160,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 161,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 162,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 163,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 164,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 165,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 166,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 167,
+        "latitude": 34.490193999999995,
+        "longitude": 36.20118433333334,
+        "average_price": 125000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 168,
+        "latitude": 35.927079,
+        "longitude": 35.98895,
+        "average_price": 150000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 169,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 170,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 171,
+        "latitude": 34.420521666666666,
+        "longitude": 36.354737,
+        "average_price": 143333.33333333334,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 172,
+        "latitude": 35.50346266666667,
+        "longitude": 36.29004833333334,
+        "average_price": 130000,
+        "chalet_features": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 173,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 174,
+        "latitude": 35.344757,
+        "longitude": 36.566745,
+        "average_price": 112500,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 175,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 176,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 177,
+        "latitude": 34.825999499999995,
+        "longitude": 36.051385,
+        "average_price": 160000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 178,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 179,
+        "latitude": 34.48471383333333,
+        "longitude": 36.221279333333335,
+        "average_price": 133333.33333333334,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 180,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 181,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 182,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 183,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 184,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 185,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 186,
+        "latitude": 32.697937,
+        "longitude": 36.672252,
+        "average_price": 145000,
+        "chalet_features": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 187,
+        "latitude": 34.770672,
+        "longitude": 36.271117,
+        "average_price": 125000,
+        "chalet_features": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 188,
+        "latitude": 35.520019,
+        "longitude": 35.778104,
+        "average_price": 200000,
+        "chalet_features": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 189,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 190,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 191,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 192,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 193,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 194,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    {
+        "id": 195,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 196,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 197,
+        "latitude": 35.2792385,
+        "longitude": 36.19067,
+        "average_price": 135000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 198,
+        "latitude": 35.687985,
+        "longitude": 36.13497,
+        "average_price": 160000,
+        "chalet_features": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 199,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 200,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            1,
+            0
+        ]
+    },
+    {
+        "id": 201,
+        "latitude": 0,
+        "longitude": 0,
+        "average_price": 0,
+        "chalet_features": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "cuisine_type": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trips": [
+            0,
+            0,
+            0,
+            0
+        ]
+    }
+]
