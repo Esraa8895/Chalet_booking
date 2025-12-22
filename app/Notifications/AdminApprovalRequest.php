@@ -39,7 +39,6 @@ class AdminApprovalRequest extends Notification
             'user' => "المستخدم {$this->name} طلب أن يصبح مالك شاليه أو شريك.",
         ];
 
-        // 🔹 هون الكود يلي قصدتلك عليه
         return [
             'title' => $titles[$this->type] ?? 'طلب جديد للموافقة',
             'message' => $messages[$this->type] ?? 'تم إرسال طلب جديد للموافقة.',
